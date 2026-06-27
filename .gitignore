@@ -1,0 +1,15 @@
+# 环境变量(含 token/api-key,绝不提交)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 本地调试产物
+/tmp_*
+*.log
+.DS_Store
